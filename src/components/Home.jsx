@@ -6,7 +6,7 @@ export default function Home() {
 
     // const fnName = ()=>{}
   return (
-    <div>Home
+    <div>this is my code
         <button onClick={()=>nav("/sdm")}>About</button>
         <button onClick={()=>nav("/products")}>Products</button>
         <button onClick={()=>nav("/state")}>State</button>
